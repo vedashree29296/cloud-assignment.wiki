@@ -1,5 +1,5 @@
 
-### Development Specifics
+## Development Specifics
 
 The programming language, corresponding packages and the framework used are given below:
 
@@ -11,7 +11,7 @@ The programming language, corresponding packages and the framework used are give
 | **Framework**     | Serverless         |
 
 
-### API overview
+## API overview
 
 
 
@@ -21,7 +21,7 @@ The programming language, corresponding packages and the framework used are give
 | **Method**        | POST                |
 | **Content Type**  |application/json     |
 
-#### Request Body
+### Request Body
 
 The POST request body accepts two parameters in JSON:
 - **text** : Input text to be passed to the API
@@ -45,7 +45,7 @@ Example Request:
 - If **"add_organisation"**, the API will consider all the names within it in addition to the default list, after removing duplicate values.
 
 
-#### Response
+### Response
 
 Success Response - **200 OK** : 
 ```
@@ -63,13 +63,14 @@ Error Response - **500 Internal server error** :
 }
 ```
 
-#### Sample Curl:
 
-```curl <FILL THIS UP>
-```
+### Sample Curl:
+
+```curl <FILL THIS UP>```
 
 
-### Code summary
+
+## Code summary
 
 - The entire repository contains one **"main.go"** file that implements the **Lambda Handler** function for the API
 
@@ -95,7 +96,7 @@ If the  above mentioned case has to be resolved, an alternative approach is to u
 - The **Spacy** library in python is a production grade NLP library that can be differentiate between the instances we mentioned above.
 - It can even detect instances like "AWS, Google Cloud, Azure".
 
-### Why wasn't this approach used
+### Why wasn't this approach used?
 - Spacy is a NLP library which uses machine learning models downloaded from the internet. 
 - The model along with the library are heavy in size which bloats up the size of the dependancies. (Also, the language changes to python, which being interpreted, adds to the bloat)
 - It might be a bit too much for this use case! :)
