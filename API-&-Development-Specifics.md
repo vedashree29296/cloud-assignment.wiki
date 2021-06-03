@@ -5,6 +5,7 @@ The programming language, corresponding packages and the framework used are give
 
 |                   |                    |
 | -------------     |-------------       |
+| **OS**            | Ubuntu 20.10       |
 | **Language**      | Go (1.16.x)        |
 | **Package**       | aws-lambda-go      |
 | **Framework**     | Serverless         |
