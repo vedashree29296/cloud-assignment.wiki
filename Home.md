@@ -25,3 +25,7 @@ Links to Pages:
 
 ```curl -X POST "https://kepxuc1vi5.execute-api.us-east-1.amazonaws.com/dev/replaceOrganisation" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"text\":\"Facebook, Netflix, Amazon and Google are called the FANG companies.\",\"add_organisation\":[\"Facebook\"]}"```
 
+### Assignment Specifics:
+- Developed in Go
+- Deployed on AWS Lambda + API Gateway using Serverless Framework.
+- CI/CD using GitHub actions
